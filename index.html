@@ -46,14 +46,14 @@
 
         .logo {
             font-family: 'Playfair Display', serif;
-            font-size: 2rem;
+            font-size: clamp(1.6rem, 4vw, 2rem);
             font-weight: 600;
             color: #3a4a5a;
         }
 
         .nav-links {
             display: flex;
-            gap: 40px;
+            gap: 30px;
             flex-wrap: wrap;
         }
 
@@ -62,8 +62,9 @@
             color: #3a4a5a;
             font-weight: 400;
             transition: color 0.3s;
-            font-size: 1rem;
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
             letter-spacing: 1px;
+            white-space: nowrap;
         }
 
         .nav-links a:hover {
@@ -79,6 +80,10 @@
             box-shadow: 0 15px 30px -10px rgba(0,0,0,0.1);
             border: 1px solid #f0e4d5;
             transition: 0.3s;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            hyphens: auto;
+            max-width: 100%;
         }
 
         .card:hover {
@@ -88,7 +93,7 @@
         /* ШАПКА */
         .hero {
             text-align: center;
-            padding: 60px 20px;
+            padding: 60px 30px;
             background: linear-gradient(135deg, #ffffff, #f8f5f0);
             border-radius: 40px;
             margin: 40px 0;
@@ -97,34 +102,37 @@
 
         .hero-name {
             font-family: 'Playfair Display', serif;
-            font-size: 4rem;
+            font-size: clamp(2.5rem, 6vw, 4rem);
             font-weight: 600;
             color: #3a4a5a;
             margin-bottom: 10px;
+            word-break: break-word;
         }
 
         .hero-profession {
-            font-size: 1.3rem;
+            font-size: clamp(1rem, 3vw, 1.3rem);
             color: #b5977a;
-            letter-spacing: 4px;
+            letter-spacing: 3px;
             text-transform: uppercase;
             margin-bottom: 30px;
+            word-break: break-word;
         }
 
         .hero-quote {
             font-family: 'Cormorant Garamond', serif;
-            font-size: 1.8rem;
+            font-size: clamp(1.4rem, 4vw, 1.8rem);
             color: #5d6d7e;
             max-width: 700px;
             margin: 0 auto;
             font-style: italic;
             line-height: 1.5;
+            word-break: break-word;
         }
 
         /* СТАТИСТИКА */
         .stats-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
             gap: 30px;
             margin: 50px 0;
         }
@@ -146,7 +154,7 @@
 
         .stat-number {
             font-family: 'Playfair Display', serif;
-            font-size: 3.5rem;
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
             font-weight: 600;
             color: #b5977a;
             line-height: 1;
@@ -154,10 +162,11 @@
         }
 
         .stat-label {
-            font-size: 1rem;
+            font-size: clamp(0.8rem, 2.5vw, 1rem);
             color: #5d6d7e;
             text-transform: uppercase;
             letter-spacing: 2px;
+            word-break: break-word;
         }
 
         /* О ПРЕПОДАВАТЕЛЕ */
@@ -176,15 +185,16 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 8rem;
+            font-size: clamp(5rem, 10vw, 8rem);
             color: white;
             border: 5px solid #f0e4d5;
         }
 
         .about-text {
-            font-size: 1.1rem;
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
             color: #3a4a5a;
             line-height: 1.8;
+            word-break: break-word;
         }
 
         .about-text p {
@@ -194,7 +204,7 @@
         /* КВАЛИФИКАЦИЯ С LIGHTBOX */
         .qual-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
             gap: 25px;
             margin: 40px 0;
         }
@@ -202,11 +212,12 @@
         .qual-item {
             background: #faf7f2;
             border-radius: 30px;
-            padding: 25px;
+            padding: 20px;
             border: 1px solid #e0d6c5;
             transition: 0.3s;
             cursor: pointer;
             text-align: center;
+            word-break: break-word;
         }
 
         .qual-item:hover {
@@ -217,7 +228,7 @@
 
         .qual-item img {
             width: 100%;
-            height: 150px;
+            height: 120px;
             object-fit: cover;
             border-radius: 20px;
             margin-bottom: 15px;
@@ -227,26 +238,26 @@
 
         .qual-year {
             font-family: 'Playfair Display', serif;
-            font-size: 1.3rem;
+            font-size: 1.2rem;
             color: #b5977a;
             margin-bottom: 5px;
         }
 
         .qual-title {
-            font-size: 1.1rem;
+            font-size: 1rem;
             font-weight: 600;
             margin-bottom: 5px;
         }
 
         .qual-place {
             color: #5d6d7e;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
         }
 
         /* ПРЕДМЕТЫ */
         .subjects-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
             gap: 15px;
             margin: 40px 0;
         }
@@ -255,11 +266,12 @@
             background: #faf7f2;
             border: 1px solid #e0d6c5;
             border-radius: 40px;
-            padding: 15px 25px;
+            padding: 15px 20px;
             text-align: center;
-            font-size: 1.1rem;
+            font-size: clamp(0.95rem, 2.5vw, 1.1rem);
             font-weight: 500;
             transition: 0.3s;
+            word-break: break-word;
         }
 
         .subject-item:hover {
@@ -272,21 +284,22 @@
         /* МЕТОДИКА */
         .methodology-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
             gap: 30px;
             margin: 40px 0;
         }
 
         .method-item {
             text-align: center;
-            padding: 30px;
+            padding: 30px 20px;
             background: #faf7f2;
             border-radius: 30px;
             border: 1px solid #e0d6c5;
+            word-break: break-word;
         }
 
         .method-icon {
-            font-size: 3rem;
+            font-size: 2.5rem;
             margin-bottom: 20px;
         }
 
@@ -298,7 +311,7 @@
 
         .method-desc {
             color: #5d6d7e;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
         }
 
         /* ОТЗЫВЫ */
@@ -317,12 +330,13 @@
             margin: 0 10px;
             background: #faf7f2;
             border-radius: 30px;
-            padding: 40px;
+            padding: 40px 30px;
             border: 1px solid #e0d6c5;
+            word-break: break-word;
         }
 
         .review-text {
-            font-size: 1rem;
+            font-size: clamp(0.95rem, 2.5vw, 1rem);
             line-height: 1.7;
             color: #3a4a5a;
             font-style: italic;
@@ -331,14 +345,14 @@
 
         .review-author {
             font-family: 'Playfair Display', serif;
-            font-size: 1.2rem;
+            font-size: clamp(1.1rem, 3vw, 1.2rem);
             color: #b5977a;
             margin-bottom: 5px;
         }
 
         .review-subject {
             color: #5d6d7e;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
         }
 
         .review-nav {
@@ -380,6 +394,7 @@
             z-index: 2000;
             justify-content: center;
             align-items: center;
+            padding: 20px;
         }
 
         .lightbox.active {
@@ -395,19 +410,20 @@
 
         .lightbox-close {
             position: absolute;
-            top: 30px;
-            right: 40px;
+            top: 20px;
+            right: 30px;
             color: white;
-            font-size: 4rem;
+            font-size: 3rem;
             cursor: pointer;
             transition: 0.3s;
-            width: 60px;
-            height: 60px;
+            width: 50px;
+            height: 50px;
             display: flex;
             align-items: center;
             justify-content: center;
             border-radius: 50%;
             background: rgba(255,255,255,0.1);
+            z-index: 2001;
         }
 
         .lightbox-close:hover {
@@ -420,17 +436,18 @@
             top: 50%;
             transform: translateY(-50%);
             color: white;
-            font-size: 3rem;
+            font-size: 2.5rem;
             cursor: pointer;
-            padding: 20px;
+            padding: 15px;
             transition: 0.3s;
             background: rgba(255,255,255,0.1);
             border-radius: 50%;
-            width: 70px;
-            height: 70px;
+            width: 60px;
+            height: 60px;
             display: flex;
             align-items: center;
             justify-content: center;
+            z-index: 2001;
         }
 
         .lightbox-nav:hover {
@@ -438,17 +455,17 @@
         }
 
         .lightbox-prev {
-            left: 30px;
+            left: 20px;
         }
 
         .lightbox-next {
-            right: 30px;
+            right: 20px;
         }
 
         /* КОНТАКТЫ */
         .contacts-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 30px;
             margin: 60px 0;
         }
@@ -456,10 +473,11 @@
         .contact-card {
             background: #ffffff;
             border-radius: 40px;
-            padding: 40px;
+            padding: 40px 30px;
             text-align: center;
             border: 1px solid #e0d6c5;
             transition: 0.3s;
+            word-break: break-word;
         }
 
         .contact-card:hover {
@@ -469,12 +487,12 @@
         }
 
         .contact-icon {
-            font-size: 2.5rem;
+            font-size: 2.2rem;
             margin-bottom: 20px;
         }
 
         .contact-label {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             text-transform: uppercase;
             color: #b5977a;
             letter-spacing: 2px;
@@ -482,7 +500,7 @@
         }
 
         .contact-value {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             color: #3a4a5a;
             margin-bottom: 20px;
             word-break: break-word;
@@ -498,6 +516,7 @@
             transition: 0.3s;
             font-weight: 500;
             background: transparent;
+            font-size: 0.95rem;
         }
 
         .contact-btn:hover {
@@ -513,19 +532,176 @@
             font-size: 0.9rem;
             border-top: 1px solid #e0d6c5;
             margin-top: 60px;
+            word-break: break-word;
         }
 
         /* АДАПТАЦИЯ */
+        @media (max-width: 992px) {
+            .review-card {
+                flex: 0 0 calc(50% - 20px);
+            }
+        }
+
         @media (max-width: 768px) {
-            .hero-name { font-size: 2.8rem; }
-            .about-grid { grid-template-columns: 1fr; }
-            .review-card { flex: 0 0 calc(100% - 20px); }
-            .navbar { flex-direction: column; text-align: center; }
-            .card { padding: 30px; }
+            .navbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero {
+                padding: 40px 20px;
+            }
+
+            .hero-name {
+                font-size: 2.2rem;
+            }
+
+            .hero-quote {
+                font-size: 1.3rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .review-card {
+                flex: 0 0 calc(100% - 20px);
+            }
+
+            .card {
+                padding: 30px;
+            }
+
             .lightbox-nav {
                 font-size: 2rem;
                 width: 50px;
                 height: 50px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .qual-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .methodology-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .subjects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contacts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-name {
+                font-size: 2rem;
+            }
+
+            .hero-profession {
+                font-size: 1rem;
+                letter-spacing: 2px;
+            }
+
+            .stat-number {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 25px;
+            }
+
+            .hero-name {
+                font-size: 1.8rem;
+            }
+
+            .hero-quote {
+                font-size: 1.2rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .subjects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-photo {
+                font-size: 5rem;
+            }
+
+            .about-text {
+                font-size: 0.95rem;
+            }
+
+            .review-card {
+                padding: 30px 20px;
+            }
+
+            .review-text {
+                font-size: 0.9rem;
+            }
+
+            .contact-card {
+                padding: 30px 20px;
+            }
+
+            .contact-value {
+                font-size: 1rem;
+            }
+
+            .lightbox-nav {
+                width: 40px;
+                height: 40px;
+                font-size: 1.5rem;
+            }
+
+            .lightbox-close {
+                top: 15px;
+                right: 20px;
+                font-size: 2.5rem;
+                width: 40px;
+                height: 40px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .logo {
+                font-size: 1.4rem;
+            }
+
+            .nav-links {
+                gap: 15px;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                font-size: 0.85rem;
+            }
+
+            .hero-name {
+                font-size: 1.5rem;
+            }
+
+            .hero-profession {
+                font-size: 0.85rem;
+            }
+
+            .hero-quote {
+                font-size: 1rem;
+            }
+
+            .stat-number {
+                font-size: 1.8rem;
             }
         }
     </style>
@@ -534,7 +710,7 @@
 
     <div class="container">
 
-        <!-- НАВИГАЦИЯ -->
+        <!-- НАВИГАЦИЯ (ИСПРАВЛЕНО) -->
         <nav class="navbar">
             <div class="logo">Елена Петрова</div>
             <div class="nav-links">
@@ -545,7 +721,7 @@
             </div>
         </nav>
 
-        <!-- ШАПКА -->
+        <!-- ШАПКА (ИСПРАВЛЕНО) -->
         <section class="hero">
             <h1 class="hero-name">ЕЛЕНА ПЕТРОВА</h1>
             <div class="hero-profession">ПРЕПОДАВАТЕЛЬ</div>
@@ -555,7 +731,7 @@
             </p>
         </section>
 
-        <!-- СТАТИСТИКА -->
+        <!-- СТАТИСТИКА (ИСПРАВЛЕНО) -->
         <section class="stats-grid">
             <div class="stat-item">
                 <div class="stat-number">15+</div>
@@ -575,9 +751,9 @@
             </div>
         </section>
 
-        <!-- О ПРЕПОДАВАТЕЛЕ -->
+        <!-- О ПРЕПОДАВАТЕЛЕ (ИСПРАВЛЕНО) -->
         <section id="about" class="card">
-            <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem; color: #3a4a5a; margin-bottom: 30px;">обо мне</h2>
+            <h2 style="font-family: 'Playfair Display'; font-size: clamp(2rem, 5vw, 2.5rem); color: #3a4a5a; margin-bottom: 30px;">обо мне</h2>
             <div class="about-grid">
                 <div class="about-photo">👩‍🏫</div>
                 <div class="about-text">
@@ -588,9 +764,9 @@
             </div>
         </section>
 
-        <!-- КВАЛИФИКАЦИЯ С LIGHTBOX -->
+        <!-- КВАЛИФИКАЦИЯ С LIGHTBOX (ИСПРАВЛЕНО) -->
         <section class="card">
-            <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem; color: #3a4a5a; margin-bottom: 30px;">дипломы и сертификаты</h2>
+            <h2 style="font-family: 'Playfair Display'; font-size: clamp(2rem, 5vw, 2.5rem); color: #3a4a5a; margin-bottom: 30px;">дипломы и сертификаты</h2>
             <div class="qual-grid">
                 <div class="qual-item" onclick="openLightbox(0)">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'%3E%3Crect width='300' height='200' fill='%23b5977a'/%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' fill='white' font-size='20' dy='.3em'%3EДиплом МПГУ%3C/text%3E%3C/svg%3E" alt="Диплом МПГУ">
@@ -619,9 +795,9 @@
             </div>
         </section>
 
-        <!-- ПРЕДМЕТЫ -->
+        <!-- ПРЕДМЕТЫ (ИСПРАВЛЕНО) -->
         <section id="subjects" class="card">
-            <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem; color: #3a4a5a; margin-bottom: 30px;">предметы</h2>
+            <h2 style="font-family: 'Playfair Display'; font-size: clamp(2rem, 5vw, 2.5rem); color: #3a4a5a; margin-bottom: 30px;">предметы</h2>
             <div class="subjects-grid">
                 <div class="subject-item">Русский язык</div>
                 <div class="subject-item">Литература</div>
@@ -634,9 +810,9 @@
             </div>
         </section>
 
-        <!-- МЕТОДИКА -->
+        <!-- МЕТОДИКА (ИСПРАВЛЕНО) -->
         <section class="card">
-            <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem; color: #3a4a5a; margin-bottom: 30px;">как проходят занятия</h2>
+            <h2 style="font-family: 'Playfair Display'; font-size: clamp(2rem, 5vw, 2.5rem); color: #3a4a5a; margin-bottom: 30px;">как проходят занятия</h2>
             <div class="methodology-grid">
                 <div class="method-item">
                     <div class="method-icon">📝</div>
@@ -661,9 +837,9 @@
             </div>
         </section>
 
-        <!-- ОТЗЫВЫ -->
+        <!-- ОТЗЫВЫ (ИСПРАВЛЕНО) -->
         <section id="reviews" class="card">
-            <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem; color: #3a4a5a; margin-bottom: 30px;">отзывы учеников</h2>
+            <h2 style="font-family: 'Playfair Display'; font-size: clamp(2rem, 5vw, 2.5rem); color: #3a4a5a; margin-bottom: 30px;">отзывы учеников</h2>
             <div class="reviews-section">
                 <div class="reviews-track" id="reviewsTrack">
                     <div class="review-card">
@@ -689,18 +865,18 @@
             </div>
         </section>
 
-        <!-- КОНТАКТЫ -->
+        <!-- КОНТАКТЫ (ИСПРАВЛЕНО) -->
         <section id="contacts" class="contacts-grid">
             <div class="contact-card">
                 <div class="contact-icon">✈️</div>
                 <div class="contact-label">TELEGRAM</div>
-                <div class="contact-value">####</div>
+                <div class="contact-value">@loremipsum</div>
                 <a href="#" class="contact-btn" target="_blank">написать</a>
             </div>
             <div class="contact-card">
                 <div class="contact-icon">💬</div>
                 <div class="contact-label">MAX</div>
-                <div class="contact-value">####</div>
+                <div class="contact-value">@loremipsum</div>
                 <a href="#" class="contact-btn" target="_blank">написать</a>
             </div>
             <div class="contact-card">
@@ -711,14 +887,14 @@
             </div>
         </section>
 
-        <!-- ПОДВАЛ -->
+        <!-- ПОДВАЛ (ИСПРАВЛЕНО) -->
         <footer class="footer">
             <p>© 2026 · Lorem Ipsum · Преподаватель</p>
         </footer>
 
     </div>
 
-    <!-- LIGHTBOX -->
+    <!-- LIGHTBOX (ИСПРАВЛЕНО) -->
     <div class="lightbox" id="lightbox">
         <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
         <span class="lightbox-nav lightbox-prev" onclick="changeImage(-1)">←</span>
@@ -727,12 +903,12 @@
     </div>
 
     <script>
-        // МАССИВ С ПУТЯМИ К ИЗОБРАЖЕНИЯМ (ЗАМЕНИТЬ НА РЕАЛЬНЫЕ)
+        // МАССИВ С ПУТЯМИ К ИЗОБРАЖЕНИЯМ
         const diplomaImages = [
-            'images/diploma1.jpg', // Реальный путь к диплому МПГУ
-            'images/diploma2.jpg', // Реальный путь к сертификату ФИПИ
-            'images/diploma3.jpg', // Реальный путь к курсам повышения
-            'images/diploma4.jpg'  // Реальный путь к сертификату по онлайн-обучению
+            'images/diploma1.jpg',
+            'images/diploma2.jpg',
+            'images/diploma3.jpg',
+            'images/diploma4.jpg'
         ];
         let currentImage = 0;
 
